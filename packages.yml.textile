@@ -1,0 +1,100 @@
+# All materials you can use are here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+# Amount can't be above 64
+# Separate item and amount exactly like this example.
+# summon_message and summon_broadcast which are in "signal" are the messages sent when summoning with a signal.
+packages:
+  name:
+    items:
+      '1':
+        material: APPLE
+        amount: 64
+        NBT:
+          tag: false
+      '2':
+        material: DIAMOND
+        amount: 1
+        NBT:
+          Unbreakable: true
+      '3':
+        material: BOOK
+        amount: 64
+        NBT:
+          tag: tag
+          anothertag: 4324
+          anotherXtag: true
+    messages:
+      claim_message: '&7You claimed &e{package_name} &7package &7at &8(&ex{x}, y{y},
+        z{z}&8)'
+      claim_broadcast: '&e{claimer} &7has claimed &e{package_name} &7at &8(&ex{x},
+        y{y}, z{z}&8)'
+      summon_message: '&eYou &7have summoned &e{package_name} &7at &8(&ex{x}, y{y},
+        z{z}&8)'
+      summon_broadcast: '&e{summoner} &7has summoned &e{package_name} &7at &8(&ex{x},
+        y{y}, z{z}&8)'
+    landing_material: JUKEBOX
+    falling_material: BEACON
+    sound_on_claim: DRAGON_BREATH
+    effect_on_claim: MOBSPAWNER_FLAMES
+    effect_till_claim: ENDER_SIGNAL
+    sound_till_claim: disable
+    lightning_on_land: true
+    firework:
+      fireworks_on_summon: 3
+      fireworks_color: RED
+      firwork_follow_package: true
+    signal:
+      material: FIREWORK
+      display_name: '&c&lSupply&f&lPackages'
+      lore:
+      - '&6Launch this firework'
+      - '&6to summon a SupplyPackage'
+      summon_message: '&eYou &7have summoned &e{package_name} &7at &8(&ex{x}, y{y},
+        z{z}&8)'
+      summon_broadcast: '&e{summoner} &7has summoned &e{package_name} &7at &8(&ex{x},
+        y{y}, z{z}&8)'
+  othername:
+    items:
+      '1':
+        material: APPLE
+        amount: 64
+        NBT:
+          tag: value
+      '2':
+        material: DIAMOND
+        amount: 1
+      '3':
+        material: BOOK
+        amount: 64
+        NBT:
+          tag: value
+    messages:
+      claim_message: '&7You claimed &e{package_name} &7package &7at &8(&ex{x}, y{y},
+        z{z}&8)'
+      claim_broadcast: '&e{claimer} &7has claimed &e{package_name} &7at &8(&ex{x},
+        y{y}, z{z}&8)'
+      summon_message: '&eYou &7have summoned &e{package_name} &7at &8(&ex{x}, y{y},
+        z{z}&8)'
+      summon_broadcast: '&e{summoner} &7has summoned &e{package_name} &7at &8(&ex{x},
+        y{y}, z{z}&8)'
+    landing_material: JUKEBOX
+    falling_material: BEACON
+    sound_on_claim: DRAGON_BREATH
+    effect_on_claim: MOBSPAWNER_FLAMES
+    effect_till_claim: ENDER_SIGNAL
+    sound_till_claim: disable
+    lightning_on_land: true
+    firework:
+      amount: 3
+      color: RED
+      follow_package: true
+    signal:
+      material: FIREWORK
+      display_name: '&c&lSupply&f&lPackages'
+      lore:
+      - '&6Launch this firework'
+      - '&6to summon a SupplyPackage'
+      summon_message: '&eYou &7have summoned &e{package_name} &7at &8(&ex{x}, y{y},
+        z{z}&8)'
+      summon_broadcast: '&e{summoner} &7has summoned &e{package_name} using a signal
+        &7at &8(&ex{x}, y{y}, z{z}&8)'
+default_supply_package: name
